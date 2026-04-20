@@ -1,0 +1,61 @@
+seed: 42
+
+date_range:
+  start: "2023-01-01"
+  end: "2025-12-31"
+
+output_dir: "./output"
+output_format: "csv"
+
+volumes:
+  persons: 5000
+  organizations: 15
+  companies: 200
+  phone_lines: 8000
+  devices: 6000
+  cell_towers: 300
+  vehicles: 3000
+  bank_accounts: 4000
+  territories: 80
+  police_units: 40
+  police_reports: 10000
+  investigations: 2000
+  operations: 50
+  arrests: 1500
+  warrants: 800
+  seizures: 600
+  evidences: 3000
+
+crime_network:
+  target_rate: 0.08
+  organization_membership: 0.12
+  multi_role_rate: 0.05
+  laranja_rate: 0.03
+  recidivist_rate: 0.15
+
+fraud_patterns:
+  financial_layering_pct: 0.20
+  pix_smurfing_pct: 0.15
+  shell_company_ring_pct: 0.25
+  cargo_theft_cell_pct: 0.10
+  corrupt_officer_pct: 0.03
+  sim_swap_pct: 0.08
+
+external:
+  coaf_alert_rate: 0.06
+  coaf_target_boost: 3
+  lpr_coverage: 0.40
+
+territory:
+  faction_count: 4
+  militia_count: 3
+  dispute_rate: 0.15
+
+governance:
+  tad_distribution:
+    A1: 0.10
+    B2: 0.30
+    C3: 0.25
+    D4: 0.15
+    E5: 0.05
+    F6: 0.15
