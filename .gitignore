@@ -13,6 +13,9 @@ env/
 # Generated output
 output/
 
+# Reference (energy sector original)
+_REFERENCE/
+
 # IDE
 .vscode/
 .idea/
